@@ -6,7 +6,9 @@ Official Components
 <details>
 <summary>
 ```
+
 *Expand*
+
 ```
 </summary>
 <details>

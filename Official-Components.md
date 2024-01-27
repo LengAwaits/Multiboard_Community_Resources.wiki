@@ -6,7 +6,7 @@ Official Components
 <details>
 <summary><em>Expand</em></summary>
 <details>
-<summary>Big Threads</summary>
+<summary><pre>   <em>Big Threads<em></pre></summary>
 
 | Name | Description | Links |
 | :--- | :---: | ---: |

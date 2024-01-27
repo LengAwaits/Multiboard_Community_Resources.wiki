@@ -1,4 +1,4 @@
-These are the official components designed by Jonathan from Keep Making
+These are the freely-available official components designed by Jonathan from Keep Making
 
 
 # Tiles
@@ -30,7 +30,16 @@ Tiles mount to surfaces and will form the basic connection interface used to hol
  </details>
 
  <details>
- <summary><em><b>Triangular Bracket Tiles</b></em></summary>
+ <summary><em><b>Rectangular Tiles</b></em></summary>
+
+ | Name | Description | Links |
+ | :--- | :---: | ---: |
+ | 6x4 | | [corner](https://thangs.com/designer/Keep%20Making/3d-model/6x4%20Multiboard%20Corner%20Tile-973836), [Side](https://thangs.com/designer/Keep%20Making/3d-model/6x4%20Multiboard%20Side%20Tile-974277) |
+ | 8x4 | | [corner](https://thangs.com/designer/Keep%20Making/3d-model/8x4%20Multiboard%20Corner%20Tile-974415), [Side](https://thangs.com/designer/Keep%20Making/3d-model/8x4%20Multiboard%20Side%20Tile-974159) |
+ </details>
+
+ <details>
+ <summary><em><b>Triangular "Bracket" Tiles</b></em></summary>
 
  | Name | Description | Links |
  | :--- | :---: | ---: |

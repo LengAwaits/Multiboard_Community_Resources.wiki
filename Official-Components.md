@@ -10,7 +10,7 @@ Tiles mount to surfaces and will form the basic connection interface used to hol
  <details>
   <summary><em><b>Square Tiles</b></em></summary>
 
-  | Name | Tile Area As Mounted | Required Printable Area | Links |
+  | Name | Per Tile Area, Assembled | Required Printable Area | Links |
   | :--- | :---: | :---: | ---: |
   | 2x2 | 50²mm Each | 57.322²mm | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/2x2%20Multiboard%20Corner%20Tile-977676), [Side](https://thangs.com/designer/Keep%20Making/3d-model/2x2%20Multiboard%20Side%20Tile-977675), [Core](https://thangs.com/designer/Keep%20Making/3d-model/2x2%20Multiboard%20Core%20Tile-977680) |
   | 3x3 | 75²mm Each | 82.322²mm | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/3x3%20Multiboard%20Corner%20Tile-977673), [Side](https://thangs.com/designer/Keep%20Making/3d-model/3x3%20Multiboard%20Side%20Tile-977677), [Core](https://thangs.com/designer/Keep%20Making/3d-model/3x3%20Multiboard%20Core%20Tile-977679) |

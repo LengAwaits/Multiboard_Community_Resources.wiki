@@ -5,11 +5,7 @@ Official Components
 # Bolts
 <details>
 <summary>
-<span>
-
-*Expand*
-
-</span>
+<p><em>Expand</em></p>
 </summary>
 <details>
 <summary>Big Threads</summary>

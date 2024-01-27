@@ -104,6 +104,18 @@ T-Bolts have partial threads and partial head. They are printed with their flat 
   | Small Thread, Flat Head | | [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Small%20Thread%2C%20Flat%20Head%2C%20T-Bolt-973894), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Small%20Thread%2C%20Flat%20Head%2C%20T-Bolt-974236), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Small%20Thread%2C%20Flat%20Head%2C%20T-Bolt-974148) |
   | Small Thread, Flat Head, Shank | | [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Small%20Thread%2C%20Flat%20Head%2C%20Shank%20T-Bolt-974207), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Small%20Thread%2C%20Flat%20Head%2C%20Shank%20T-Bolt-974278), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Small%20Thread%2C%20Flat%20Head%2C%20Shank%20T-Bolt-974362) |
  </details>
+ <details>
+  <summary><em>T-Bolt Caps<em></summary>
+
+  | Name | Description | Links |
+  | :--- | :---: | ---: |
+  | Big Thread, T-Bolt Cap, Standard Head | | [link](https://thangs.com/designer/Keep%20Making/3d-model/Big%20Thread%2C%20T-Bolt%20Cap-974315) |
+  | Big Thread, T-Bolt Cap, Flat Head | | [link](https://thangs.com/designer/Keep%20Making/3d-model/Big%20Thread%2C%20Flat%20Head%2C%20T-Bolt%20Cap-974330) |
+  | Mid Thread, T-Bolt Cap, Standard Head | | [link](https://thangs.com/designer/Keep%20Making/3d-model/Mid%20Thread%2C%20T-Bolt%20Cap-974015) |
+  | Mid Thread, T-Bolt Cap, Flat Head | | [link](https://thangs.com/designer/Keep%20Making/3d-model/Mid%20Thread%2C%20Flat%20Head%2C%20T-Bolt%20Cap-974339) |
+  | Small Thread, T-Bolt Cap, Standard Head | | [link](https://thangs.com/designer/Keep%20Making/3d-model/Small%20Thread%2C%20T-Bolt%20Cap-973951) |
+  | Small Thread, T-Bolt Cap, Flat Head | | [link](https://thangs.com/designer/Keep%20Making/3d-model/Small%20Thread%2C%20Flat%20Head%2C%20T-Bolt%20Cap-974215) |
+ </details>
 </details>
 
 # Honeycomb Wall Cross-Compatibility

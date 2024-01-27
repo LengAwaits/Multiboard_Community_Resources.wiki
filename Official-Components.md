@@ -2,10 +2,9 @@ Official Components
 
 ***
 
-# Bolts
 <details>
 
- <summary>Expand</summary>
+ <summary><h1>Bolts</h1></summary>
 
  <blockquote>
 

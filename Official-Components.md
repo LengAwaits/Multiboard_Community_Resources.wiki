@@ -53,7 +53,7 @@ Tiles mount to surfaces and will form the basic connection interface used to hol
 
 # Standard Bolts
 Standard Bolts have fully round threads and a full head. They are printed with their heads touching the build plate. They hold things onto other things.
-Bolt length does not include the head. Shank bolts include ~6.4mm of unthreaded shank area between the head of the bolt and the threads.
+Bolt length *does not* include the head, but *does* include the shank (if present). Shank bolts include ~3.5mm of unthreaded shank area between the head of the bolt and the threads.
 <details>
  <summary><em><b>Expand Standard Bolts Parts List</b></em></summary>
  <blockquote>
@@ -111,7 +111,7 @@ Bolt length does not include the head. Shank bolts include ~6.4mm of unthreaded 
 
 # T-Bolts
 T-Bolts have partial threads and a partial head. They are printed with a flat side touching the build plate for increased structural integrity. They hold things onto other things.
-Bolt length does not include the head. Shank bolts include ~6.4mm of unthreaded shank area between the head of the bolt and the threads.
+Bolt length *does not* include the head, but *does* include the shank (if present). Shank bolts include ~3.5mm of unthreaded shank area between the head of the bolt and the threads.
 <details>
  <summary><em><b>Expand T-Bolts Parts List</b></em></summary>
  <blockquote>

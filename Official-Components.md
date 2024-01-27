@@ -1,4 +1,3 @@
-<b>Official Components</b>
 <details>
  <summary><h2>Bolts</h2></summary>
  <blockquote>

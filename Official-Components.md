@@ -170,31 +170,6 @@ T-Bolt Caps press onto the heads of T-Bolts to allow them to have full octagonal
  </details>
 </details>
 
-# Brackets
-<details>
- <summary><em><b>Expand Brackets Parts List</b></em></summary>
- <blockquote>
- <details>
-  <summary><em><b>PART TYPE 1 NAME</b><em></summary>
-
-  | Name | Description | Links |
-  | :--- | :---: | ---: |
-  | | | |
- </details>
-</details>
-
-# Honeycomb Wall Cross-Compatibility
-<details>
- <summary><em><b>Expand Honeycomb Wall Cross-Compatibility Parts List</b></em></summary>
- <blockquote>
- <details>
-  <summary><em><b>PART TYPE 1 NAME</b><em></summary>
-
-  | Name | Description | Links |
-  | :--- | :---: | ---: |
-  | | | |
-  | | | |
- </details>
-</details>
 
 
+ADDITIONAL RESOURCES COMING SOON

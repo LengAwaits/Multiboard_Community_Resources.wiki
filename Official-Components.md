@@ -1,12 +1,12 @@
 These are the official components designed by Jonathan from Keep Making
 
-# Bolts
-Bolts hold things onto other things.
+# Standard Bolts
+Standard Bolts have fully round threads and a full head. They hold things onto other things.
 <details>
- <summary><em>Expand Bolts Parts List</em></summary>
+ <summary><em>Expand Standard Bolts Parts List</em></summary>
  <blockquote>
   <details>
-  <summary><em><b>Big Thread</b><em></summary>
+  <summary><em><b>Big Thread Standard Bolts</b><em></summary>
 
   | Name | Description | Links |
   | :--- | :---: | ---: |
@@ -29,7 +29,7 @@ Bolts hold things onto other things.
  </details>
 
  <details>
- <summary><em><b>Mid Thread</b><em></summary>
+ <summary><em><b>Mid Thread Standard Bolts</b><em></summary>
 
  | Name | Description | Links |
  | :--- | :---: | ---: |
@@ -44,7 +44,7 @@ Bolts hold things onto other things.
  </details>
 
  <details>
- <summary><em><b>Small Thread</b><em></summary>
+ <summary><em><b>Small Thread Standard Bolts</b><em></summary>
 
  | Name | Description | Links |
  | :--- | :---: | ---: |
@@ -54,6 +54,21 @@ Bolts hold things onto other things.
  | Small Thread, Plain Head, Shank | | [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Small%20Thread%2C%20Plain%20Head%2C%20Shank%20Bolt-974088), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Small%20Thread%2C%20Plain%20Head%2C%20Shank%20Bolt-974286), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Small%20Thread%2C%20Plain%20Head%2C%20Shank%20Bolt-973958) |
  | Small Thread, Flat Head | | [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Small%20Thread%2C%20Flat%20Head%2C%20Bolt-974190), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Small%20Thread%2C%20Flat%20Head%2C%20Bolt-974055), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Small%20Thread%2C%20Flat%20Head%2C%20Bolt-974272) |
  | Small Thread, Flat Head, Shank | | [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Small%20Thread%2C%20Flat%20Head%2C%20Shank%20Bolt-974175), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Small%20Thread%2C%20Flat%20Head%2C%20Shank%20Bolt-973981), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Small%20Thread%2C%20Flat%20Head%2C%20Shank%20Bolt-974038) |
+ </details>
+</details>
+
+# T-Bolts
+T-Bolts have partial threads and partial head. They are printed on their side for increased structural integrity. They hold things onto other things.
+<details>
+ <summary><em>Expand T-Bolts Parts List</em></summary>
+ <blockquote>
+ <details>
+  <summary><em>Big Thread T-Bolts<em></summary>
+
+  | Name | Description | Links |
+  | :--- | :---: | ---: |
+  | | | |
+  | | | |
  </details>
 </details>
 

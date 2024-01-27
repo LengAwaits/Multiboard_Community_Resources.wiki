@@ -1,9 +1,51 @@
 These are the official components designed by Jonathan from Keep Making
 
+
+# Tiles
+
+Tiles mount to surfaces and will form the basic connection interface used to hold things onto your Multiboard. Each octagonal cell spans 25²mm.
+<details>
+ <summary><em><b>Expand Tiles Parts List</b></em></summary>
+ <blockquote>
+ <details>
+  <summary><em><b>Square Tiles</b></em></summary>
+
+  | Name | Description | Links |
+  | :--- | :---: | ---: |
+  | 2x2 | 50²mm per tile. Requires 57.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/2x2%20Multiboard%20Corner%20Tile-977676), [Side](https://thangs.com/designer/Keep%20Making/3d-model/2x2%20Multiboard%20Side%20Tile-977675), [Core](https://thangs.com/designer/Keep%20Making/3d-model/2x2%20Multiboard%20Core%20Tile-977680) |
+  | 3x3 | 75²mm per tile. Requires 82.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/3x3%20Multiboard%20Corner%20Tile-977673), [Side](https://thangs.com/designer/Keep%20Making/3d-model/3x3%20Multiboard%20Side%20Tile-977677), [Core](https://thangs.com/designer/Keep%20Making/3d-model/3x3%20Multiboard%20Core%20Tile-977679) |
+  | 4x4 | 100²mm per tile. Requires 107.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/4x4%20Multiboard%20Corner%20Tile-977674), [Side](https://thangs.com/designer/Keep%20Making/3d-model/4x4%20Multiboard%20Side%20Tile-977696), [Core](https://thangs.com/designer/Keep%20Making/3d-model/4x4%20Multiboard%20Core%20Tile-977678) |
+  | 5x5 | 125²mm per tile. Requires 132.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/5x5%20Multiboard%20Corner%20Tile-977708), [Side](https://thangs.com/designer/Keep%20Making/3d-model/5x5%20Multiboard%20Side%20Tile-977724), [Core](https://thangs.com/designer/Keep%20Making/3d-model/5x5%20Multiboard%20Core%20Tile-977700) |
+  | 6x6 | 150²mm per tile. Requires 157.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/6x6%20Multiboard%20Corner%20Tile-974371), [Side](https://thangs.com/designer/Keep%20Making/3d-model/6x6%20Multiboard%20Side%20Tile-973907), [Core](https://thangs.com/designer/Keep%20Making/3d-model/6x6%20Multiboard%20Core%20Tile-974378) |
+  | 7x7 | 175²mm per tile. Requires 182.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/7x7%20Multiboard%20Corner%20Tile-977705), [Side](https://thangs.com/designer/Keep%20Making/3d-model/7x7%20Multiboard%20Side%20Tile-977697), [Core](https://thangs.com/designer/Keep%20Making/3d-model/7x7%20Multiboard%20Core%20Tile-977695) |
+  | 8x8 | 200²mm per tile. Requires 207.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/8x8%20Multiboard%20Corner%20Tile-973975), [Side](https://thangs.com/designer/Keep%20Making/3d-model/8x8%20Multiboard%20Side%20Tile-973831), [Core](https://thangs.com/designer/Keep%20Making/3d-model/8x8%20Multiboard%20Core%20Tile-974214) |
+  | 9x9 | 225²mm per tile. Requires 232.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/9x9%20Multiboard%20Corner%20Tile-977704), [Side](https://thangs.com/designer/Keep%20Making/3d-model/9x9%20Multiboard%20Side%20Tile-977682), [Core](https://thangs.com/designer/Keep%20Making/3d-model/9x9%20Multiboard%20Core%20Tile-977730) |
+  | 10x10 | 250²mm per tile. Requires 257.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/10x10%20Multiboard%20Corner%20Tile-977727), [Side](https://thangs.com/designer/Keep%20Making/3d-model/10x10%20Multiboard%20Side%20Tile-977715), [Core](https://thangs.com/designer/Keep%20Making/3d-model/10x10%20Multiboard%20Core%20Tile-977706) |
+  | 11x11 | 275²mm per tile. Requires 282.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/11x11%20Multiboard%20Corner%20Tile-977689), [Side](https://thangs.com/designer/Keep%20Making/3d-model/11x11%20Multiboard%20Side%20Tile-977703), [Core](https://thangs.com/designer/Keep%20Making/3d-model/11x11%20Multiboard%20Core%20Tile-977692) |
+  | 12x12 | 300²mm per tile. Requires 307.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/12x12%20Multiboard%20Corner%20Tile-977707), [Side](https://thangs.com/designer/Keep%20Making/3d-model/12x12%20Multiboard%20Side%20Tile-977717), [Core](https://thangs.com/designer/Keep%20Making/3d-model/12x12%20Multiboard%20Core%20Tile-977693) |
+  | 13x13 | 325²mm per tile. Requires 332.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/13x13%20Multiboard%20Corner%20Tile-977712), [Side](https://thangs.com/designer/Keep%20Making/3d-model/13x13%20Multiboard%20Side%20Tile-977681), [Core](https://thangs.com/designer/Keep%20Making/3d-model/13x13%20Multiboard%20Core%20Tile-977691) |
+  | 14x14 | 350²mm per tile. Requires 357.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/14x14%20Multiboard%20Corner%20Tile-977699), [Side](https://thangs.com/designer/Keep%20Making/3d-model/14x14%20Multiboard%20Side%20Tile-977702), [Core](https://thangs.com/designer/Keep%20Making/3d-model/14x14%20Multiboard%20Core%20Tile-977690) |
+  | 15x15 | 375²mm per tile. Requires 382.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/15x15%20Multiboard%20Corner%20Tile-977719), [Side](https://thangs.com/designer/Keep%20Making/3d-model/15x15%20Multiboard%20Side%20Tile-977686), [Core](https://thangs.com/designer/Keep%20Making/3d-model/15x15%20Multiboard%20Core%20Tile-977709) |
+  | 16x16 | 400²mm per tile. Requires 407.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/16x16%20Multiboard%20Corner%20Tile-977701), [Side](https://thangs.com/designer/Keep%20Making/3d-model/16x16%20Multiboard%20Side%20Tile-977722), [Core](https://thangs.com/designer/Keep%20Making/3d-model/16x16%20Multiboard%20Core%20Tile-977711) |
+ </details>
+
+ <details>
+ <summary><em><b>Triangular Bracket Tiles</b></em></summary>
+
+ | Name | Description | Links |
+ | :--- | :---: | ---: |
+ | 4x4 | | [link](https://thangs.com/designer/Keep%20Making/3d-model/4x4%20Multiboard%20Tile%20Bracket-973963) |
+ | 7x7 | | [link](https://thangs.com/designer/Keep%20Making/3d-model/7x7%20Multiboard%20Tile%20Bracket-974123) |
+ | 8x8 | | [link](https://thangs.com/designer/Keep%20Making/3d-model/8x8%20Multiboard%20Tile%20Bracket-974087) |
+ </details>
+
+</details>
+
+
 # Standard Bolts
 Standard Bolts have fully round threads and a full head. They are printed with their heads touching the build plate. They hold things onto other things.
 <details>
- <summary><em>Expand Standard Bolts Parts List</em></summary>
+ <summary><em><b>Expand Standard Bolts Parts List</b></em></summary>
  <blockquote>
   <details>
   <summary><em><b>Big Thread Standard Bolts</b></em></summary>
@@ -60,10 +102,10 @@ Standard Bolts have fully round threads and a full head. They are printed with t
 # T-Bolts
 T-Bolts have partial threads and a partial head. They are printed with a flat side touching the build plate for increased structural integrity. They hold things onto other things.
 <details>
- <summary><em>Expand T-Bolts Parts List</em></summary>
+ <summary><em><b>Expand T-Bolts Parts List</b></em></summary>
  <blockquote>
  <details>
-  <summary><em>Big Thread T-Bolts</em></summary>
+  <summary><em><b>Big Thread T-Bolts</b></em></summary>
 
   | Name | Description | Links |
   | :--- | :---: | ---: |
@@ -81,7 +123,7 @@ T-Bolts have partial threads and a partial head. They are printed with a flat si
   | Big Thread, Flat Head, Shank | | [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Big%20Thread%2C%20Flat%20Head%2C%20Shank%20T-Bolt-974485), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Big%20Thread%2C%20Flat%20Head%2C%20Shank%20T-Bolt-974039), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Big%20Thread%2C%20Flat%20Head%2C%20Shank%20T-Bolt-974327) |
  </details>
  <details>
-  <summary><em>Mid Thread T-Bolts</em></summary>
+  <summary><em><b>Mid Thread T-Bolts</b></em></summary>
 
   | Name | Description | Links |
   | :--- | :---: | ---: |
@@ -95,7 +137,7 @@ T-Bolts have partial threads and a partial head. They are printed with a flat si
   | Mid Thread, Push-Fit Head, Small Thread Hole, Shank | | [10mm](https://thangs.com/designer/Keep%20Making/3d-model/10%20mm%20Mid%20Thread%2C%20Push-Fit%20Head%2C%20Small%20Thread%20Hole%2C%20Shank%20T-Bolt-974262), [18mm](https://thangs.com/designer/Keep%20Making/3d-model/18%20mm%20Mid%20Thread%2C%20Push-Fit%20Head%2C%20Small%20Thread%20Hole%2C%20Shank%20T-Bolt-974351), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Mid%20Thread%2C%20Push-Fit%20Head%2C%20Small%20Thread%20Hole%2C%20Shank%20T-Bolt-974414) |
  </details>
  <details>
-  <summary><em>Small Thread T-Bolts</em></summary>
+  <summary><em><b>Small Thread T-Bolts</b></em></summary>
 
   | Name | Description | Links |
   | :--- | :---: | ---: |
@@ -105,7 +147,7 @@ T-Bolts have partial threads and a partial head. They are printed with a flat si
   | Small Thread, Flat Head, Shank | | [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Small%20Thread%2C%20Flat%20Head%2C%20Shank%20T-Bolt-974207), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Small%20Thread%2C%20Flat%20Head%2C%20Shank%20T-Bolt-974278), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Small%20Thread%2C%20Flat%20Head%2C%20Shank%20T-Bolt-974362) |
  </details>
  <details>
-  <summary><em>T-Bolt Caps<em></summary>
+  <summary><em><b>T-Bolt Caps</b><em></summary>
 T-Bolt Caps press onto the heads of T-Bolts to allow them to have full octagonal caps.
 
   | Name | Description | Links |
@@ -121,10 +163,10 @@ T-Bolt Caps press onto the heads of T-Bolts to allow them to have full octagonal
 
 # Brackets
 <details>
- <summary><em>Expand Brackets Parts List</em></summary>
+ <summary><em><b>Expand Brackets Parts List</b></em></summary>
  <blockquote>
  <details>
-  <summary><em>PART TYPE 1 NAME<em></summary>
+  <summary><em><b>PART TYPE 1 NAME</b><em></summary>
 
   | Name | Description | Links |
   | :--- | :---: | ---: |
@@ -132,41 +174,12 @@ T-Bolt Caps press onto the heads of T-Bolts to allow them to have full octagonal
  </details>
 </details>
 
-# Tiles
-
-Tiles mount to surfaces and will form the basic connection interface used to hold things onto your Multiboard. Add 7.322mm 
-<details>
- <summary><em>Expand Tiles Parts List</em></summary>
- <blockquote>
- <details>
-  <summary><em>Square Tiles</em></summary>
-
-  | Name | Description | Links |
-  | :--- | :---: | ---: |
-  | 2x2 | 50²mm per tile. Requires 57.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/2x2%20Multiboard%20Corner%20Tile-977676), [Side](https://thangs.com/designer/Keep%20Making/3d-model/2x2%20Multiboard%20Side%20Tile-977675), [Core](https://thangs.com/designer/Keep%20Making/3d-model/2x2%20Multiboard%20Core%20Tile-977680) |
-  | 3x3 | 75²mm per tile. Requires 82.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/3x3%20Multiboard%20Corner%20Tile-977673), [Side](https://thangs.com/designer/Keep%20Making/3d-model/3x3%20Multiboard%20Side%20Tile-977677), [Core](https://thangs.com/designer/Keep%20Making/3d-model/3x3%20Multiboard%20Core%20Tile-977679) |
-  | 4x4 | 100²mm per tile. Requires 107.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/4x4%20Multiboard%20Corner%20Tile-977674), [Side](https://thangs.com/designer/Keep%20Making/3d-model/4x4%20Multiboard%20Side%20Tile-977696), [Core](https://thangs.com/designer/Keep%20Making/3d-model/4x4%20Multiboard%20Core%20Tile-977678) |
-  | 5x5 | 125²mm per tile. Requires 132.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/5x5%20Multiboard%20Corner%20Tile-977708), [Side](https://thangs.com/designer/Keep%20Making/3d-model/5x5%20Multiboard%20Side%20Tile-977724), [Core](https://thangs.com/designer/Keep%20Making/3d-model/5x5%20Multiboard%20Core%20Tile-977700) |
-  | 6x6 | 150²mm per tile. Requires 157.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/6x6%20Multiboard%20Corner%20Tile-974371), [Side](https://thangs.com/designer/Keep%20Making/3d-model/6x6%20Multiboard%20Side%20Tile-973907), [Core](https://thangs.com/designer/Keep%20Making/3d-model/6x6%20Multiboard%20Core%20Tile-974378) |
-  | 7x7 | 175²mm per tile. Requires 182.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/7x7%20Multiboard%20Corner%20Tile-977705), [Side](https://thangs.com/designer/Keep%20Making/3d-model/7x7%20Multiboard%20Side%20Tile-977697), [Core](https://thangs.com/designer/Keep%20Making/3d-model/7x7%20Multiboard%20Core%20Tile-977695) |
-  | 8x8 | 200²mm per tile. Requires 207.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/8x8%20Multiboard%20Corner%20Tile-973975), [Side](https://thangs.com/designer/Keep%20Making/3d-model/8x8%20Multiboard%20Side%20Tile-973831), [Core](https://thangs.com/designer/Keep%20Making/3d-model/8x8%20Multiboard%20Core%20Tile-974214) |
-  | 9x9 | 225²mm per tile. Requires 232.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/9x9%20Multiboard%20Corner%20Tile-977704), [Side](https://thangs.com/designer/Keep%20Making/3d-model/9x9%20Multiboard%20Side%20Tile-977682), [Core](https://thangs.com/designer/Keep%20Making/3d-model/9x9%20Multiboard%20Core%20Tile-977730) |
-  | 10x10 | 250²mm per tile. Requires 257.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/10x10%20Multiboard%20Corner%20Tile-977727), [Side](https://thangs.com/designer/Keep%20Making/3d-model/10x10%20Multiboard%20Side%20Tile-977715), [Core](https://thangs.com/designer/Keep%20Making/3d-model/10x10%20Multiboard%20Core%20Tile-977706) |
-  | 11x11 | 275²mm per tile. Requires 282.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/11x11%20Multiboard%20Corner%20Tile-977689), [Side](https://thangs.com/designer/Keep%20Making/3d-model/11x11%20Multiboard%20Side%20Tile-977703), [Core](https://thangs.com/designer/Keep%20Making/3d-model/11x11%20Multiboard%20Core%20Tile-977692) |
-  | 12x12 | 300²mm per tile. Requires 307.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/12x12%20Multiboard%20Corner%20Tile-977707), [Side](https://thangs.com/designer/Keep%20Making/3d-model/12x12%20Multiboard%20Side%20Tile-977717), [Core](https://thangs.com/designer/Keep%20Making/3d-model/12x12%20Multiboard%20Core%20Tile-977693) |
-  | 13x13 | 325²mm per tile. Requires 332.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/13x13%20Multiboard%20Corner%20Tile-977712), [Side](https://thangs.com/designer/Keep%20Making/3d-model/13x13%20Multiboard%20Side%20Tile-977681), [Core](https://thangs.com/designer/Keep%20Making/3d-model/13x13%20Multiboard%20Core%20Tile-977691) |
-  | 14x14 | 350²mm per tile. Requires 357.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/14x14%20Multiboard%20Corner%20Tile-977699), [Side](https://thangs.com/designer/Keep%20Making/3d-model/14x14%20Multiboard%20Side%20Tile-977702), [Core](https://thangs.com/designer/Keep%20Making/3d-model/14x14%20Multiboard%20Core%20Tile-977690) |
-  | 15x15 | 375²mm per tile. Requires 382.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/15x15%20Multiboard%20Corner%20Tile-977719), [Side](https://thangs.com/designer/Keep%20Making/3d-model/15x15%20Multiboard%20Side%20Tile-977686), [Core](https://thangs.com/designer/Keep%20Making/3d-model/15x15%20Multiboard%20Core%20Tile-977709) |
-  | 16x16 | 400²mm per tile. Requires 407.322²mm of printable area. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/16x16%20Multiboard%20Corner%20Tile-977701), [Side](https://thangs.com/designer/Keep%20Making/3d-model/16x16%20Multiboard%20Side%20Tile-977722), [Core](https://thangs.com/designer/Keep%20Making/3d-model/16x16%20Multiboard%20Core%20Tile-977711) |
- </details>
-</details>
-
 # Honeycomb Wall Cross-Compatibility
 <details>
- <summary><em>Expand Honeycomb Wall Cross-Compatibility Parts List</em></summary>
+ <summary><em><b>Expand Honeycomb Wall Cross-Compatibility Parts List</b></em></summary>
  <blockquote>
  <details>
-  <summary><em>PART TYPE 1 NAME<em></summary>
+  <summary><em><b>PART TYPE 1 NAME</b><em></summary>
 
   | Name | Description | Links |
   | :--- | :---: | ---: |

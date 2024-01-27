@@ -18,14 +18,14 @@ Bolts hold things onto other things.
  | Big Thread, Plain Head, Shank || [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Big%20Thread%2C%20Plain%20Head%2C%20Shank%20Bolt-974056), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Big%20Thread%2C%20Plain%20Head%2C%20Shank%20Bolt-974007), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Big%20Thread%2C%20Plain%20Head%2C%20Shank%20Bolt-973844) |
  | Big Thread, Push-Fit Head, Small Thread Hole || [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Big%20Thread%2C%20Push-Fit%20Head%2C%20Small%20Thread%20Hole%2C%20Bolt-974376), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Big%20Thread%2C%20Push-Fit%20Head%2C%20Small%20Thread%20Hole%2C%20Bolt-973830), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Big%20Thread%2C%20Push-Fit%20Head%2C%20Small%20Thread%20Hole%2C%20Bolt-974395) |
  | Big Thread, Push-Fit Head, Small Thread Hole, Shank || [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Big%20Thread%2C%20Push-Fit%20Head%2C%20Small%20Thread%20Hole%2C%20Shank%20Bolt-974031), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Big%20Thread%2C%20Push-Fit%20Head%2C%20Small%20Thread%20Hole%2C%20Shank%20Bolt-974227), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Big%20Thread%2C%20Push-Fit%20Head%2C%20Small%20Thread%20Hole%2C%20Shank%20Bolt-974356) |
- | Big Thread, Flat Push-Fit Head, Small Thread Hole || [9mm](), [13mm](), [20mm]() |
- | Big Thread, Flat Push-Fit Head, Small Thread Hole, Shank || [9mm](), [13mm](), [20mm]() |
- | Big Thread, Flat Head, Push-Fit Hole || [9mm](), [13mm](), [20mm]() |
- | Big Thread, Flat Head, Push-Fit Hole, Shank || [9mm](), [13mm](), [20mm]() |
- | Big Thread, Flat Head || [9mm](), [13mm](), [20mm]() |
- | Big Thread, Flat Head, Shank || [9mm](), [13mm](), [20mm]() |
- | Big Thread, Flat Head, Small Thread Hole || [9mm](), [13mm](), [20mm]() |
- | Big Thread, Flat Head, Small Thread Hole, Shank || [9mm](), [13mm](), [20mm]() |
+ | Big Thread, Flat Push-Fit Head, Small Thread Hole || [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Big%20Thread%2C%20Flat%20Push-Fit%20Head%2C%20Small%20Thread%20Hole%2C%20Bolt-973876), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Big%20Thread%2C%20Flat%20Push-Fit%20Head%2C%20Small%20Thread%20Hole%2C%20Bolt-973908) |
+ | Big Thread, Flat Push-Fit Head, Small Thread Hole, Shank || [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Big%20Thread%2C%20Flat%20Push-Fit%20Head%2C%20Small%20Thread%20Hole%2C%20Shank%20Bolt-974120), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Big%20Thread%2C%20Flat%20Push-Fit%20Head%2C%20Small%20Thread%20Hole%2C%20Shank%20Bolt-974270) |
+ | Big Thread, Flat Head, Push-Fit Hole || [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Big%20Thread%2C%20Flat%20Head%2C%20Push-Fit%20Hole%2C%20Bolt-974471), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Big%20Thread%2C%20Flat%20Head%2C%20Push-Fit%20Hole%2C%20Bolt-974374), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Big%20Thread%2C%20Flat%20Head%2C%20Push-Fit%20Hole%2C%20Bolt-974218) |
+ | Big Thread, Flat Head, Push-Fit Hole, Shank || [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Big%20Thread%2C%20Flat%20Head%2C%20Push-Fit%20Hole%2C%20Shank%20Bolt-974472), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Big%20Thread%2C%20Flat%20Head%2C%20Push-Fit%20Hole%2C%20Shank%20Bolt-974187), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Big%20Thread%2C%20Flat%20Head%2C%20Push-Fit%20Hole%2C%20Shank%20Bolt-974405) |
+ | Big Thread, Flat Head || [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Big%20Thread%2C%20Flat%20Head%2C%20Bolt-974474), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Big%20Thread%2C%20Flat%20Head%2C%20Bolt-974063), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Big%20Thread%2C%20Flat%20Head%2C%20Bolt-973926) |
+ | Big Thread, Flat Head, Shank || [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Big%20Thread%2C%20Flat%20Head%2C%20Shank%20Bolt-974473), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Big%20Thread%2C%20Flat%20Head%2C%20Shank%20Bolt-974117), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Big%20Thread%2C%20Flat%20Head%2C%20Shank%20Bolt-973977) |
+ | Big Thread, Flat Head, Small Thread Hole || [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Big%20Thread%2C%20Flat%20Head%2C%20Small%20Thread%20Hole%2C%20Bolt-973848), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Big%20Thread%2C%20Flat%20Head%2C%20Small%20Thread%20Hole%2C%20Bolt-973841), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Big%20Thread%2C%20Flat%20Head%2C%20Small%20Thread%20Hole%2C%20Bolt-974138) |
+ | Big Thread, Flat Head, Small Thread Hole, Shank || [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Big%20Thread%2C%20Flat%20Head%2C%20Small%20Thread%20Hole%2C%20Shank%20Bolt-973937), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Big%20Thread%2C%20Flat%20Head%2C%20Small%20Thread%20Hole%2C%20Shank%20Bolt-974231), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Big%20Thread%2C%20Flat%20Head%2C%20Small%20Thread%20Hole%2C%20Shank%20Bolt-974167) |
  </details>
 
  <details>
@@ -34,13 +34,13 @@ Bolts hold things onto other things.
  | Name | Description | Links |
  | :--- | :---: | ---: |
  | Mid Thread, Push-Fit Head, Small Thread Hole | | [10mm](https://thangs.com/designer/Keep%20Making/3d-model/10%20mm%20Mid%20Thread%2C%20Push-Fit%20Head%2C%20Small%20Thread%20Hole%2C%20Bolt-974197), [18mm](https://thangs.com/designer/Keep%20Making/3d-model/18%20mm%20Mid%20Thread%2C%20Push-Fit%20Head%2C%20Small%20Thread%20Hole%2C%20Bolt-974113), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Mid%20Thread%2C%20Push-Fit%20Head%2C%20Small%20Thread%20Hole%2C%20Bolt-973955) |
- | Mid Thread, Push-Fit Head, Small Thread Hole, Shank | | |
- | Mid Thread, Plain Head | | |
- | Mid Thread, Plain Head, Shank | | |
- | Mid Thread, Flat Head | | |
- | Mid Thread, Flat Head, Shank | | |
- | Mid Thread, Flat Head, Small Thread Hole | | |
- | Mid Thread, Flat Head, Small Thread Hole, Shank | | |
+ | Mid Thread, Push-Fit Head, Small Thread Hole, Shank | | [10mm](https://thangs.com/designer/Keep%20Making/3d-model/10%20mm%20Mid%20Thread%2C%20Push-Fit%20Head%2C%20Small%20Thread%20Hole%2C%20Shank%20Bolt-974287), [18mm](https://thangs.com/designer/Keep%20Making/3d-model/18%20mm%20Mid%20Thread%2C%20Push-Fit%20Head%2C%20Small%20Thread%20Hole%2C%20Shank%20Bolt-974130), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Mid%20Thread%2C%20Push-Fit%20Head%2C%20Small%20Thread%20Hole%2C%20Shank%20Bolt-974102) |
+ | Mid Thread, Plain Head | | [10mm](https://thangs.com/designer/Keep%20Making/3d-model/10%20mm%20Mid%20Thread%2C%20Plain%20Head%2C%20Bolt-974189), [18mm](https://thangs.com/designer/Keep%20Making/3d-model/18%20mm%20Mid%20Thread%2C%20Plain%20Head%2C%20Bolt-974160), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Mid%20Thread%2C%20Plain%20Head%2C%20Bolt-973941) |
+ | Mid Thread, Plain Head, Shank | | [10mm](https://thangs.com/designer/Keep%20Making/3d-model/10%20mm%20Mid%20Thread%2C%20Plain%20Head%2C%20Shank%20Bolt-974333), [18mm](https://thangs.com/designer/Keep%20Making/3d-model/18%20mm%20Mid%20Thread%2C%20Plain%20Head%2C%20Shank%20Bolt-973924), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Mid%20Thread%2C%20Plain%20Head%2C%20Shank%20Bolt-973929) |
+ | Mid Thread, Flat Head | | [10mm](https://thangs.com/designer/Keep%20Making/3d-model/10%20mm%20Mid%20Thread%2C%20Flat%20Head%2C%20Bolt-973845), [18mm](https://thangs.com/designer/Keep%20Making/3d-model/18%20mm%20Mid%20Thread%2C%20Flat%20Head%2C%20Bolt-974212), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Mid%20Thread%2C%20Flat%20Head%2C%20Bolt-974129) |
+ | Mid Thread, Flat Head, Shank | | [10mm](https://thangs.com/designer/Keep%20Making/3d-model/10%20mm%20Mid%20Thread%2C%20Flat%20Head%2C%20Shank%20Bolt-974093), [18mm](https://thangs.com/designer/Keep%20Making/3d-model/18%20mm%20Mid%20Thread%2C%20Flat%20Head%2C%20Shank%20Bolt-974114), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Mid%20Thread%2C%20Flat%20Head%2C%20Shank%20Bolt-973902) |
+ | Mid Thread, Flat Head, Small Thread Hole | | [10mm](https://thangs.com/designer/Keep%20Making/3d-model/10%20mm%20Mid%20Thread%2C%20Flat%20Head%2C%20Small%20Thread%20Hole%2C%20Bolt-974396), [18mm](https://thangs.com/designer/Keep%20Making/3d-model/18%20mm%20Mid%20Thread%2C%20Flat%20Head%2C%20Small%20Thread%20Hole%2C%20Bolt-974248), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Mid%20Thread%2C%20Flat%20Head%2C%20Small%20Thread%20Hole%2C%20Bolt-974021) |
+ | Mid Thread, Flat Head, Small Thread Hole, Shank | | [10mm](https://thangs.com/designer/Keep%20Making/3d-model/10%20mm%20Mid%20Thread%2C%20Flat%20Head%2C%20Small%20Thread%20Hole%2C%20Shank%20Bolt-974133), [18mm](https://thangs.com/designer/Keep%20Making/3d-model/18%20mm%20Mid%20Thread%2C%20Flat%20Head%2C%20Small%20Thread%20Hole%2C%20Shank%20Bolt-974382), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Mid%20Thread%2C%20Flat%20Head%2C%20Small%20Thread%20Hole%2C%20Shank%20Bolt-973896) |
  </details>
 
  <details>
@@ -48,12 +48,12 @@ Bolts hold things onto other things.
 
  | Name | Description | Links |
  | :--- | :---: | ---: |
- | Small Thread, Small Thread Head | | |
- | Small Thread, Small Thread Head, Shank | | |
- | Small Thread, Plain Head | | |
- | Small Thread, Plain Head, Shank | | |
- | Small Thread, Flat Head | | |
- | Small Thread, Flat Head, Shank | | |
+ | Small Thread, Small Thread Head | | [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Small%20Thread%2C%20Small%20Thread%20Head%2C%20Bolt-974141), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Small%20Thread%2C%20Small%20Thread%20Head%2C%20Bolt-974240), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Small%20Thread%2C%20Small%20Thread%20Head%2C%20Bolt-974090) |
+ | Small Thread, Small Thread Head, Shank | | [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Small%20Thread%2C%20Small%20Thread%20Head%2C%20Shank%20Bolt-973856), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Small%20Thread%2C%20Small%20Thread%20Head%2C%20Shank%20Bolt-974289), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Small%20Thread%2C%20Small%20Thread%20Head%2C%20Shank%20Bolt-974104) |
+ | Small Thread, Plain Head | | [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Small%20Thread%2C%20Plain%20Head%2C%20Bolt-973869), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Small%20Thread%2C%20Plain%20Head%2C%20Bolt-974409), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Small%20Thread%2C%20Plain%20Head%2C%20Bolt-974302) |
+ | Small Thread, Plain Head, Shank | | [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Small%20Thread%2C%20Plain%20Head%2C%20Shank%20Bolt-974088), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Small%20Thread%2C%20Plain%20Head%2C%20Shank%20Bolt-974286), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Small%20Thread%2C%20Plain%20Head%2C%20Shank%20Bolt-973958) |
+ | Small Thread, Flat Head | | [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Small%20Thread%2C%20Flat%20Head%2C%20Bolt-974190), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Small%20Thread%2C%20Flat%20Head%2C%20Bolt-974055), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Small%20Thread%2C%20Flat%20Head%2C%20Bolt-974272) |
+ | Small Thread, Flat Head, Shank | | [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Small%20Thread%2C%20Flat%20Head%2C%20Shank%20Bolt-974175), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Small%20Thread%2C%20Flat%20Head%2C%20Shank%20Bolt-973981), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Small%20Thread%2C%20Flat%20Head%2C%20Shank%20Bolt-974038) |
  </details>
 </details>
 

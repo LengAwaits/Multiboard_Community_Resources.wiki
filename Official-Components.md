@@ -3,9 +3,9 @@ These are the freely-available official components designed by Jonathan from Kee
 
 # Tiles
 
-**Tiles mount to surfaces and will form the basic connection interface used to hold things onto your Multiboard.
+**Tiles mount to surfaces and will form the basic connection interface used to hold things onto your Multiboard.**
 
-Each octagonal cell spans 25²mm.**
+Each octagonal cell spans 25²mm.
 <details>
  <summary><em><b>Expand Tiles Parts List</b></em></summary>
  <blockquote>

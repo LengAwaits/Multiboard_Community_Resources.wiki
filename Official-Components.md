@@ -1,7 +1,7 @@
 These are the official components designed by Jonathan from Keep Making
 
 # Standard Bolts
-Standard Bolts have fully round threads and a full head. They hold things onto other things.
+Standard Bolts have fully round threads and a full head. They are printed with their heads touching the build plate. They hold things onto other things.
 <details>
  <summary><em>Expand Standard Bolts Parts List</em></summary>
  <blockquote>
@@ -58,7 +58,7 @@ Standard Bolts have fully round threads and a full head. They hold things onto o
 </details>
 
 # T-Bolts
-T-Bolts have partial threads and partial head. They are printed on their side for increased structural integrity. They hold things onto other things.
+T-Bolts have partial threads and partial head. They are printed with their flat side touching the build plate for increased structural integrity. They hold things onto other things.
 <details>
  <summary><em>Expand T-Bolts Parts List</em></summary>
  <blockquote>
@@ -99,8 +99,10 @@ T-Bolts have partial threads and partial head. They are printed on their side fo
 
   | Name | Description | Links |
   | :--- | :---: | ---: |
-  | | | [](), [](), []() |
-  | | | [](), [](), []() |
+  | Small Thread, Plain Head | | [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Small%20Thread%2C%20Plain%20Head%2C%20T-Bolt-974363), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Small%20Thread%2C%20Plain%20Head%2C%20T-Bolt-974332), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Small%20Thread%2C%20Plain%20Head%2C%20T-Bolt-973957) |
+  | Small Thread, Plain Head, Shank | | [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Small%20Thread%2C%20Plain%20Head%2C%20Shank%20T-Bolt-973840), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Small%20Thread%2C%20Plain%20Head%2C%20Shank%20T-Bolt-974107), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Small%20Thread%2C%20Plain%20Head%2C%20Shank%20T-Bolt-973866) |
+  | Small Thread, Flat Head | | [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Small%20Thread%2C%20Flat%20Head%2C%20T-Bolt-973894), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Small%20Thread%2C%20Flat%20Head%2C%20T-Bolt-974236), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Small%20Thread%2C%20Flat%20Head%2C%20T-Bolt-974148) |
+  | Small Thread, Flat Head, Shank | | [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Small%20Thread%2C%20Flat%20Head%2C%20Shank%20T-Bolt-974207), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Small%20Thread%2C%20Flat%20Head%2C%20Shank%20T-Bolt-974278), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Small%20Thread%2C%20Flat%20Head%2C%20Shank%20T-Bolt-974362) |
  </details>
 </details>
 

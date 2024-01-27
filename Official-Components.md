@@ -4,8 +4,7 @@ Official Components
 
 # Bolts
 <details>
-<summary>
-
+<summary>&nbsp
 *Expand*
 
 </summary>

@@ -3,13 +3,9 @@ Official Components
 ***
 
 <details>
-
  <summary><h2>Bolts</h2></summary>
-
  <blockquote>
-
   <details>
-
   <summary><em>Big Thread<em></summary>
 
   | Name | Description | Links |
@@ -25,8 +21,28 @@ Official Components
  | Mid Thread, Push-Fit Head, Small Thread Hole | | |
  </details>
 </details>
+<details>
+ <summary><h2>Honeycomb Wall</h2></summary>
+ <blockquote>
+ <details>
+  <summary><em>PART TYPE 1 NAME<em></summary>
 
-# Honeycomb Wall
+  | Name | Description | Links |
+  | :--- | :---: | ---: |
+  | | | |
+  | | | |
+ </details>
+
+ <details>
+ <summary><em>PART TYPE 2 NAME<em></summary>
+
+  | Name | Description | Links |
+  | :--- | :---: | ---: |
+  | | | |
+ </details>
+ 
+ 
+</details>
 
 # Inside Brackets
 

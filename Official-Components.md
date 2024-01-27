@@ -67,8 +67,30 @@ T-Bolts have partial threads and partial head. They are printed on their side fo
 
   | Name | Description | Links |
   | :--- | :---: | ---: |
-  | | | |
-  | | | |
+  | | | [](), [](), []() |
+  | | | [](), [](), []() |
+  | | | [](), [](), []() |
+  | | | [](), [](), []() |
+  | | | [](), [](), []() |
+  | | | [](), [](), []() |
+ </details>
+ <details>
+  <summary><em>Mid Thread T-Bolts<em></summary>
+
+  | Name | Description | Links |
+  | :--- | :---: | ---: |
+  | | | [](), [](), []() |
+  | | | [](), [](), []() |
+  | | | [](), [](), []() |
+  | | | [](), [](), []() |
+ </details>
+ <details>
+  <summary><em>Small Thread T-Bolts<em></summary>
+
+  | Name | Description | Links |
+  | :--- | :---: | ---: |
+  | | | [](), [](), []() |
+  | | | [](), [](), []() |
  </details>
 </details>
 

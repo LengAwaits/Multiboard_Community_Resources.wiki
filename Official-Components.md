@@ -2,7 +2,7 @@ Official Components
 
 <details>
 <summary>Bolts</summary>
-# Bolts
+### Bolts
 </details>
 
 # Honeycomb Wall

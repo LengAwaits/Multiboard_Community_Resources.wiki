@@ -6,7 +6,7 @@ Standard Bolts have fully round threads and a full head. They are printed with t
  <summary><em>Expand Standard Bolts Parts List</em></summary>
  <blockquote>
   <details>
-  <summary><em><b>Big Thread Standard Bolts</b><em></summary>
+  <summary><em><b>Big Thread Standard Bolts</b></em></summary>
 
   | Name | Description | Links |
   | :--- | :---: | ---: |
@@ -29,7 +29,7 @@ Standard Bolts have fully round threads and a full head. They are printed with t
  </details>
 
  <details>
- <summary><em><b>Mid Thread Standard Bolts</b><em></summary>
+ <summary><em><b>Mid Thread Standard Bolts</b></em></summary>
 
  | Name | Description | Links |
  | :--- | :---: | ---: |
@@ -44,7 +44,7 @@ Standard Bolts have fully round threads and a full head. They are printed with t
  </details>
 
  <details>
- <summary><em><b>Small Thread Standard Bolts</b><em></summary>
+ <summary><em><b>Small Thread Standard Bolts</b></em></summary>
 
  | Name | Description | Links |
  | :--- | :---: | ---: |
@@ -58,12 +58,12 @@ Standard Bolts have fully round threads and a full head. They are printed with t
 </details>
 
 # T-Bolts
-T-Bolts have partial threads and partial head. They are printed with their flat side touching the build plate for increased structural integrity. They hold things onto other things.
+T-Bolts have partial threads and a partial head. They are printed with a flat side touching the build plate for increased structural integrity. They hold things onto other things.
 <details>
  <summary><em>Expand T-Bolts Parts List</em></summary>
  <blockquote>
  <details>
-  <summary><em>Big Thread T-Bolts<em></summary>
+  <summary><em>Big Thread T-Bolts</em></summary>
 
   | Name | Description | Links |
   | :--- | :---: | ---: |
@@ -81,7 +81,7 @@ T-Bolts have partial threads and partial head. They are printed with their flat 
   | Big Thread, Flat Head, Shank | | [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Big%20Thread%2C%20Flat%20Head%2C%20Shank%20T-Bolt-974485), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Big%20Thread%2C%20Flat%20Head%2C%20Shank%20T-Bolt-974039), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Big%20Thread%2C%20Flat%20Head%2C%20Shank%20T-Bolt-974327) |
  </details>
  <details>
-  <summary><em>Mid Thread T-Bolts<em></summary>
+  <summary><em>Mid Thread T-Bolts</em></summary>
 
   | Name | Description | Links |
   | :--- | :---: | ---: |
@@ -95,7 +95,7 @@ T-Bolts have partial threads and partial head. They are printed with their flat 
   | Mid Thread, Push-Fit Head, Small Thread Hole, Shank | | [10mm](https://thangs.com/designer/Keep%20Making/3d-model/10%20mm%20Mid%20Thread%2C%20Push-Fit%20Head%2C%20Small%20Thread%20Hole%2C%20Shank%20T-Bolt-974262), [18mm](https://thangs.com/designer/Keep%20Making/3d-model/18%20mm%20Mid%20Thread%2C%20Push-Fit%20Head%2C%20Small%20Thread%20Hole%2C%20Shank%20T-Bolt-974351), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Mid%20Thread%2C%20Push-Fit%20Head%2C%20Small%20Thread%20Hole%2C%20Shank%20T-Bolt-974414) |
  </details>
  <details>
-  <summary><em>Small Thread T-Bolts<em></summary>
+  <summary><em>Small Thread T-Bolts</em></summary>
 
   | Name | Description | Links |
   | :--- | :---: | ---: |
@@ -106,6 +106,7 @@ T-Bolts have partial threads and partial head. They are printed with their flat 
  </details>
  <details>
   <summary><em>T-Bolt Caps<em></summary>
+T-Bolt Caps press onto the heads of T-Bolts to allow them to have full octagonal caps.
 
   | Name | Description | Links |
   | :--- | :---: | ---: |
@@ -118,9 +119,9 @@ T-Bolts have partial threads and partial head. They are printed with their flat 
  </details>
 </details>
 
-# Honeycomb Wall Cross-Compatibility
+# Brackets
 <details>
- <summary><em>Expand Honeycomb Wall Cross-Compatibility Parts List</em></summary>
+ <summary><em>Expand Brackets Parts List</em></summary>
  <blockquote>
  <details>
   <summary><em>PART TYPE 1 NAME<em></summary>
@@ -128,13 +129,41 @@ T-Bolts have partial threads and partial head. They are printed with their flat 
   | Name | Description | Links |
   | :--- | :---: | ---: |
   | | | |
-  | | | |
  </details>
 </details>
 
-# Brackets
+# Tiles
+
+Tiles mount to surfaces and will form the basic connection interface used to hold things onto your Multiboard.
 <details>
- <summary><em>Expand Brackets Parts List</em></summary>
+ <summary><em>Expand Tiles Parts List</em></summary>
+ <blockquote>
+ <details>
+  <summary><em>Square Tiles</em></summary>
+
+  | Name | Description | Links |
+  | :--- | :---: | ---: |
+  | 2x2 | 50x50mm per tile. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/2x2%20Multiboard%20Corner%20Tile-977676), [Side](https://thangs.com/designer/Keep%20Making/3d-model/2x2%20Multiboard%20Side%20Tile-977675), [Core](https://thangs.com/designer/Keep%20Making/3d-model/2x2%20Multiboard%20Core%20Tile-977680) |
+  | 3x3 | 75x75mm per tile. | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/3x3%20Multiboard%20Corner%20Tile-977673), [Side](https://thangs.com/designer/Keep%20Making/3d-model/3x3%20Multiboard%20Side%20Tile-977677), [Core](https://thangs.com/designer/Keep%20Making/3d-model/3x3%20Multiboard%20Core%20Tile-977679) |
+  | 4x4 | 100x100mm per tile. | |
+  | 5x5 | 125x125mm per tile. | |
+  | 6x6 | 150x150mm per tile. | |
+  | 7x7 | 175x175mm per tile. | |
+  | 8x8 | 200x200mm per tile. | |
+  | 9x9 | 225x225mm per tile. | |
+  | 10x10 | 250x250mm per tile. | |
+  | 11x11 | 275x275mm per tile. | |
+  | 12x12 | 300x300mm per tile. | |
+  | 13x13 | 325x325mm per tile. | |
+  | 14x14 | 350x350mm per tile. | |
+  | 15x15 | 375x375mm per tile. | |
+  | 16x16 | 400x400mm per tile. | |
+ </details>
+</details>
+
+# Honeycomb Wall Cross-Compatibility
+<details>
+ <summary><em>Expand Honeycomb Wall Cross-Compatibility Parts List</em></summary>
  <blockquote>
  <details>
   <summary><em>PART TYPE 1 NAME<em></summary>

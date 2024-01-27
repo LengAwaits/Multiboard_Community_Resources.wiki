@@ -34,8 +34,8 @@ Tiles mount to surfaces and will form the basic connection interface used to hol
 
  | Name | Description | Links |
  | :--- | :---: | ---: |
- | 6x4 | | [corner](https://thangs.com/designer/Keep%20Making/3d-model/6x4%20Multiboard%20Corner%20Tile-973836), [Side](https://thangs.com/designer/Keep%20Making/3d-model/6x4%20Multiboard%20Side%20Tile-974277) |
- | 8x4 | | [corner](https://thangs.com/designer/Keep%20Making/3d-model/8x4%20Multiboard%20Corner%20Tile-974415), [Side](https://thangs.com/designer/Keep%20Making/3d-model/8x4%20Multiboard%20Side%20Tile-974159) |
+ | 6x4 | 150x100mm | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/6x4%20Multiboard%20Corner%20Tile-973836), [Side](https://thangs.com/designer/Keep%20Making/3d-model/6x4%20Multiboard%20Side%20Tile-974277) |
+ | 8x4 | 200x100mm | [Corner](https://thangs.com/designer/Keep%20Making/3d-model/8x4%20Multiboard%20Corner%20Tile-974415), [Side](https://thangs.com/designer/Keep%20Making/3d-model/8x4%20Multiboard%20Side%20Tile-974159) |
  </details>
 
  <details>
@@ -43,9 +43,9 @@ Tiles mount to surfaces and will form the basic connection interface used to hol
 
  | Name | Description | Links |
  | :--- | :---: | ---: |
- | 4x4 | | [link](https://thangs.com/designer/Keep%20Making/3d-model/4x4%20Multiboard%20Tile%20Bracket-973963) |
- | 7x7 | | [link](https://thangs.com/designer/Keep%20Making/3d-model/7x7%20Multiboard%20Tile%20Bracket-974123) |
- | 8x8 | | [link](https://thangs.com/designer/Keep%20Making/3d-model/8x8%20Multiboard%20Tile%20Bracket-974087) |
+ | 4x4 | 100x100mm | [link](https://thangs.com/designer/Keep%20Making/3d-model/4x4%20Multiboard%20Tile%20Bracket-973963) |
+ | 7x7 | 175x175mm | [link](https://thangs.com/designer/Keep%20Making/3d-model/7x7%20Multiboard%20Tile%20Bracket-974123) |
+ | 8x8 | 200x200mm | [link](https://thangs.com/designer/Keep%20Making/3d-model/8x8%20Multiboard%20Tile%20Bracket-974087) |
  </details>
 
 </details>

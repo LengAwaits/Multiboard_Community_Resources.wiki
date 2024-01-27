@@ -1,5 +1,9 @@
+These are the official components designed by Jonathan from Keep Making
+
+# Bolts
+Bolts hold things onto other things.
 <details>
- <summary><h2>Bolts</h2></summary>
+ <summary><em>Expand Bolts Parts List</em></summary>
  <blockquote>
   <details>
   <summary><em><b>Big Thread</b><em></summary>
@@ -8,21 +12,22 @@
   | :--- | :---: | ---: |
   | Big Thread, Multihead, Push-Fit Hole | | [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Big%20Thread%2C%20Multihead%2C%20Push-Fit%20Hole%2C%20Bolt-974208), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Big%20Thread%2C%20Multihead%2C%20Push-Fit%20Hole%2C%20Bolt-974096), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Big%20Thread%2C%20Multihead%2C%20Push-Fit%20Hole%2C%20Bolt-973917)|
  | Big Thread, Multihead, Push-Fit Hole, Shank | | [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Big%20Thread%2C%20Multihead%2C%20Push-Fit%20Hole%2C%20Shank%20Bolt-974352), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Big%20Thread%2C%20Multihead%2C%20Push-Fit%20Hole%2C%20Shank%20Bolt-974066), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Big%20Thread%2C%20Multihead%2C%20Push-Fit%20Hole%2C%20Shank%20Bolt-973897) |
- | Big Thread, Push-Fit Hole |||
- | Big Thread, Push-Fit Hole, Shank |||
- | Big Thread, Plain Head |||
- | Big Thread, Plain Head, Shank |||
- | Big Thread, Push-Fit Head, Small Thread Hole |||
- | Big Thread, Push-Fit Head, Small Thread Hole, Shank |||
- | Big Thread, Flat Push-Fit Head, Small Thread Hole |||
- | Big Thread, Flat Push-Fit Head, Small Thread Hole, Shank |||
- | Big Thread, Flat Head, Push-Fit Hole |||
- | Big Thread, Flat Head, Push-Fit Hole, Shank |||
- | Big Thread, Flat Head |||
- | Big Thread, Flat Head, Shank |||
- | Big Thread, Flat Head, Small Thread Hole |||
- | Big Thread, Flat Head, Small Thread Hole, Shank |||
+ | Big Thread, Push-Fit Hole || [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Big%20Thread%2C%20Push-Fit%20Hole%2C%20Bolt-974369), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Big%20Thread%2C%20Push-Fit%20Hole%2C%20Bolt-974422), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Big%20Thread%2C%20Push-Fit%20Hole%2C%20Bolt-974122) |
+ | Big Thread, Push-Fit Hole, Shank || [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Big%20Thread%2C%20Push-Fit%20Hole%2C%20Shank%20Bolt-974182), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Big%20Thread%2C%20Push-Fit%20Hole%2C%20Shank%20Bolt-974353), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Big%20Thread%2C%20Push-Fit%20Hole%2C%20Shank%20Bolt-973893) |
+ | Big Thread, Plain Head || [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Big%20Thread%2C%20Plain%20Head%2C%20Bolt-974293), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Big%20Thread%2C%20Plain%20Head%2C%20Bolt-973861), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Big%20Thread%2C%20Plain%20Head%2C%20Bolt-974417) |
+ | Big Thread, Plain Head, Shank || [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Big%20Thread%2C%20Plain%20Head%2C%20Shank%20Bolt-974056), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Big%20Thread%2C%20Plain%20Head%2C%20Shank%20Bolt-974007), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Big%20Thread%2C%20Plain%20Head%2C%20Shank%20Bolt-973844) |
+ | Big Thread, Push-Fit Head, Small Thread Hole || [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Big%20Thread%2C%20Push-Fit%20Head%2C%20Small%20Thread%20Hole%2C%20Bolt-974376), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Big%20Thread%2C%20Push-Fit%20Head%2C%20Small%20Thread%20Hole%2C%20Bolt-973830), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Big%20Thread%2C%20Push-Fit%20Head%2C%20Small%20Thread%20Hole%2C%20Bolt-974395) |
+ | Big Thread, Push-Fit Head, Small Thread Hole, Shank || [9mm](https://thangs.com/designer/Keep%20Making/3d-model/9%20mm%20Big%20Thread%2C%20Push-Fit%20Head%2C%20Small%20Thread%20Hole%2C%20Shank%20Bolt-974031), [13mm](https://thangs.com/designer/Keep%20Making/3d-model/13%20mm%20Big%20Thread%2C%20Push-Fit%20Head%2C%20Small%20Thread%20Hole%2C%20Shank%20Bolt-974227), [20mm](https://thangs.com/designer/Keep%20Making/3d-model/20%20mm%20Big%20Thread%2C%20Push-Fit%20Head%2C%20Small%20Thread%20Hole%2C%20Shank%20Bolt-974356) |
+ | Big Thread, Flat Push-Fit Head, Small Thread Hole || [9mm](), [13mm](), [20mm]() |
+ | Big Thread, Flat Push-Fit Head, Small Thread Hole, Shank || [9mm](), [13mm](), [20mm]() |
+ | Big Thread, Flat Head, Push-Fit Hole || [9mm](), [13mm](), [20mm]() |
+ | Big Thread, Flat Head, Push-Fit Hole, Shank || [9mm](), [13mm](), [20mm]() |
+ | Big Thread, Flat Head || [9mm](), [13mm](), [20mm]() |
+ | Big Thread, Flat Head, Shank || [9mm](), [13mm](), [20mm]() |
+ | Big Thread, Flat Head, Small Thread Hole || [9mm](), [13mm](), [20mm]() |
+ | Big Thread, Flat Head, Small Thread Hole, Shank || [9mm](), [13mm](), [20mm]() |
  </details>
+
  <details>
  <summary><em><b>Mid Thread</b><em></summary>
 
@@ -37,6 +42,7 @@
  | Mid Thread, Flat Head, Small Thread Hole | | |
  | Mid Thread, Flat Head, Small Thread Hole, Shank | | |
  </details>
+
  <details>
  <summary><em><b>Small Thread</b><em></summary>
 
@@ -51,9 +57,9 @@
  </details>
 </details>
 
-
+# Honeycomb Wall Cross-Compatibility
 <details>
- <summary><h2>Honeycomb Wall</h2></summary>
+ <summary><em>Expand Honeycomb Wall Cross-Compatibility Parts List</em></summary>
  <blockquote>
  <details>
   <summary><em>PART TYPE 1 NAME<em></summary>
@@ -63,42 +69,20 @@
   | | | |
   | | | |
  </details>
+</details>
 
+# Brackets
+<details>
+ <summary><em>Expand Brackets Parts List</em></summary>
+ <blockquote>
  <details>
- <summary><em>PART TYPE 2 NAME<em></summary>
+  <summary><em>PART TYPE 1 NAME<em></summary>
 
   | Name | Description | Links |
   | :--- | :---: | ---: |
   | | | |
+  | | | |
  </details>
- 
- 
 </details>
 
-# Inside Brackets
 
-# Mounting
-
-# Multigrid
-
-# Multirails
-
-# Nuts
-
-# Outside Brackets
-
-# Pegboard
-
-# Push-Fit
-
-# Rods
-
-# Sliding Multirails
-
-# Sliding Rails
-
-# Snaps
-
-# Tiles
-
-# Washers

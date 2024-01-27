@@ -1,8 +1,10 @@
 Official Components
 
+***
+
+# Bolts
 <details>
-<summary>Bolts</summary>
-### Bolts
+<summary>Expand</summary>
 </details>
 
 # Honeycomb Wall

@@ -4,7 +4,7 @@ Official Components
 
 <details>
 
- <summary><h1>Bolts</h1></summary>
+ <summary><h2>Bolts</h2></summary>
 
  <blockquote>
 

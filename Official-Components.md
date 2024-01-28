@@ -54,6 +54,7 @@ Each octagonal cell spans 25²mm.
 
 # Mounting
 **Mounting parts allow you attach your Multiboard tile array to various surfaces.**
+
 *SECTION INCOMPLETE - UNDER DEVELOPMENT*
 <details>
  <summary><em><b>Expand Mounting Parts List</b></em></summary>

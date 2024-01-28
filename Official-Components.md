@@ -3,7 +3,7 @@ These are the freely-available official components designed by Jonathan from Kee
 
 # Tiles
 
-**Tiles mount to surfaces and will form the basic connection interface used to hold things onto your Multiboard.**
+**Tiles connect to one another with Connector Snaps to form Tile Arrays. Tiles and/or Tile Arrays mount to surfaces with Mounting Snaps and will form the basic connection interface used to hold things onto your Multiboard.**
 
 Each octagonal cell spans 25²mm.
 <details>
@@ -52,6 +52,65 @@ Each octagonal cell spans 25²mm.
 
 </details>
 
+# Mounting
+**Mounting parts allow you attach your Multiboard tile array to various surfaces.**
+<details>
+ <summary><em><b>Expand Mounting Parts List</b></em></summary>
+ <blockquote>
+ <details>
+  <summary><em><b>Off-A-Surface (offset) Mounting Parts</b></em></summary>
+
+  | Name | Description | Links |
+  | :--- | :---: | ---: |
+  | | | |
+  | | | |
+ </details>
+
+ <details>
+  <summary><em><b>On-A-Surface (flush) Mounting Parts</b></em></summary>
+
+  | Name | Description | Links |
+  | :--- | :---: | ---: |
+  | | | |
+  | | | |
+ </details>
+
+ <details>
+  <summary><em><b>Free Standing Mounting Parts</b></em></summary>
+
+  | Name | Description | Links |
+  | :--- | :---: | ---: |
+  | | | |
+  | | | |
+ </details>
+
+ <details>
+  <summary><em><b>Command Strip Mounting Parts</b></em></summary>
+
+  | Name | Description | Links |
+  | :--- | :---: | ---: |
+  | | | |
+  | | | |
+ </details>
+
+ <details>
+  <summary><em><b>Pole Mounting Parts</b></em></summary>
+
+  | Name | Description | Links |
+  | :--- | :---: | ---: |
+  | | | |
+  | | | |
+ </details>
+
+ <details>
+  <summary><em><b>French Cleat Mounting Parts</b></em></summary>
+
+  | Name | Description | Links |
+  | :--- | :---: | ---: |
+  | | | |
+  | | | |
+ </details>
+</details>
 
 # Standard Bolts
 **Standard Bolts have fully round threads and a full head. They are printed with their heads touching the build plate. They hold things onto other things.**
